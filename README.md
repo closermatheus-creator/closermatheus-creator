@@ -2,7 +2,7 @@
 
 **Desenvolvedor Full Stack | Inteligência Artificial | Automações | SaaS**
 
-Transformo necessidades de negócio em produtos digitais, desde a definição de requisitos e regras de negócio até a integração de APIs, testes e implantação. Minha experiência combina desenvolvimento assistido por IA, gestão de tráfego e operações comerciais.
+Transformo necessidades de negócio em produtos digitais, desde a definição de requisitos e regras de negócio até a integração de APIs, testes e implantação. Minha experiência combina desenvolvimento assistido por IA, gestão de tráfego e operações comerciais. Tenho duas passagens pelo **Rei do Tráfego (Agência Rei)**, incluindo atuação de três meses em 2026, e experiência profissional de sete meses com **Bottrel** em 2025, o que reforça minha visão prática de negócios.
 
 ## Projetos em produção
 
